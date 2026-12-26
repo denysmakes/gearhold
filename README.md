@@ -2,7 +2,7 @@
 
 A retro first-person shooter about a clockwork keep: find the keys, read the levers' code, beat the warden and get out.
 
-**[Play in the browser](https://denysmakes.github.io/gearhold/)** · [Windows](https://github.com/denysmakes/gearhold/releases/latest/download/gearhold-windows.zip) · [Linux](https://github.com/denysmakes/gearhold/releases/latest/download/gearhold-linux.zip)
+**[Play in the browser](https://denysmakes.github.io/gearhold/)** · [Windows](https://denysmakes.github.io/gearhold/gearhold-windows.zip) · [Linux](https://denysmakes.github.io/gearhold/gearhold-linux.zip)
 
 ![Gearhold](shot.png)
 
